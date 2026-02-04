@@ -1,0 +1,187 @@
+/* --------------------------
+   TOP NAVBAR SECTION
+--------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden !important;
+}
+
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.08);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-left img {
+  height: 45px;
+}
+
+.search-boxes {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-input {
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 260px;
+  background: #fff;
+}
+
+.search-btn {
+  padding: 10px 25px;
+  background: #163b65;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.login-btn {
+  background: transparent;
+  border: none;
+  color: #1d1d1d;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-btn {
+  padding: 10px 20px;
+  background: #163b65;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* --------------------------
+   ROLE SELECTION AREA
+--------------------------- */
+.role-container {
+  width: 80%;
+  margin: 40px auto;
+  text-align: center;
+  font-family: "Inter", Arial, sans-serif;
+  padding-top: 40px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #1d1d1d;
+}
+
+/* GRID STYLES */
+.role-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 45px;
+  flex-wrap: wrap;
+}
+
+/* ROLE CARDS */
+.role-card {
+  width: 170px;
+  height: 170px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 2px 16px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid #e6e6e6;
+  transition: 0.3s ease-in-out;
+}
+
+.role-card:hover {
+  transform: translateY(-6px);
+  border-color: #163b65;
+}
+
+.role-card.active {
+  border: 2px solid #0b4f3a;
+  background: #e8fff3;
+  box-shadow: 0 4px 16px rgba(0, 128, 0, 0.18);
+}
+
+/* ICONS */
+.role-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 12px;
+}
+
+.role-card p {
+  font-size: 16px;
+  font-weight: 500;
+  color: #1c1c1c;
+}
+
+/* --------------------------
+   ACTION BUTTONS
+--------------------------- */
+.role-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.home-btn,
+.continue-btn {
+  padding: 12px 38px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Home Button */
+.home-btn {
+  background: #ffffff;
+  border: 2px solid #163b65;
+  color: #163b65;
+}
+
+.home-btn:hover {
+  background: #eef7ff;
+}
+
+/* Continue Button */
+.continue-btn {
+  background: #163b65;
+  color: white;
+}
+
+.continue-btn:hover {
+  background: #0d2c4c;
+}
